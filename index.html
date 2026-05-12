@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Aula JS - Cadastro de Postagem</title>
+  <style>
+    body { font-family: sans-serif; margin: 20px; line-height: 1.6; }
+    form { margin-bottom: 20px; display: flex; flex-direction: column; max-width: 400px; }
+    label { font-weight: bold; margin-top: 10px; }
+    input, textarea { padding: 8px; margin-bottom: 10px; }
+    pre { background: #f4f4f4; padding: 10px; border: 1px solid #ccc; }
+    ul { list-style: none; padding: 0; }
+    li { background: #e9f5ff; margin-bottom: 10px; padding: 10px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+
+  <h1>Cadastro de Postagem</h1>
+  <p>Aluno: <strong>[Coloque Seu Nome Aqui]</strong></p>
+
+  <form id="post-form">
+    <label for="input-title">Título</label>
+    <input type="text" id="input-title" placeholder="Digite o título..." required />
+
+    <label for="input-body">Conteúdo</label>
+    <textarea id="input-body" placeholder="Digite o conteúdo..." required></textarea>
+
+    <button type="submit">Enviar POST</button>
+  </form>
+
+  <h3>Resposta do Servidor (POST):</h3>
+  <pre id="response-post">Aguardando envio...</pre>
+
+  <hr />
+
+  <button id="btn-get">Buscar Posts (GET)</button>
+
+  <h3>Lista de Posts:</h3>
+  <ul id="post-list"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
